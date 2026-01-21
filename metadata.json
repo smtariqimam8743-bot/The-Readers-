@@ -1,0 +1,8 @@
+{
+  "name": "The Readers School",
+  "description": "A modern, responsive school portal for students, teachers, and admins, featuring an AI-powered assistant and comprehensive management tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
